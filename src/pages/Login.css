@@ -1,0 +1,42 @@
+.login-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: radial-gradient(circle at center, hsla(210, 80%, 60%, 0.1) 0%, var(--bg-dark) 70%);
+}
+
+.login-container {
+    width: 100%;
+    max-width: 400px;
+}
+
+.login-form {
+    padding: 40px;
+}
+
+.login-form h2 {
+    margin-bottom: 8px;
+}
+
+.text-muted {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+}
+
+.login-form .text-muted {
+    margin-bottom: 24px;
+}
+
+.link-primary {
+    color: var(--primary);
+}
+
+.link-primary:hover {
+    text-decoration: underline;
+}
+
+.text-sm {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
